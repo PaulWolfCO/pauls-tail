@@ -1,0 +1,23 @@
+{
+  "original": {
+    "sentence": "This restaurant is amazing!",
+    "logits": [
+      [
+        -4.523326873779297,
+        4.306851387023926
+      ]
+    ],
+    "prediction": 1
+  },
+  "t_df": 3,
+  "blend_alpha": 0.3,
+  "t_weights": [
+    0.64,
+    0.36
+  ],
+  "adjusted_logits": [
+    -1.4364070024347864,
+    1.4364066727925295
+  ],
+  "new_prediction": 1
+}
